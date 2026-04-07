@@ -1,4 +1,4 @@
-# Day 28 - Voting System CLI
+# 28 - Voting System CLI
 
 Python CLI voting system with voter registration, single-vote enforcement, candidate selection, and result counting using SQLite.
 
